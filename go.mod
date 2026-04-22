@@ -1,4 +1,4 @@
-module github.com/hectormalot/omgo
+module github.com/manazoid/omgo
 
 go 1.21
 

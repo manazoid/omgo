@@ -8,7 +8,7 @@ A Go client for the [Open-Meteo](https://open-meteo.com) weather API. Supports w
 ## Installation
 
 ```bash
-go get github.com/hectormalot/omgo
+go get github.com/manazoid/omgo
 ```
 
 Requires Go 1.21 or later.
@@ -23,7 +23,7 @@ import (
     "fmt"
     "log"
 
-    "github.com/hectormalot/omgo"
+    "github.com/manazoid/omgo"
 )
 
 func main() {

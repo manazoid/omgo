@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hectormalot/omgo"
+	"github.com/manazoid/omgo"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )
